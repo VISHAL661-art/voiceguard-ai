@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-12-06T05:03:06.741867+00:00",
+  "dataset": {
+    "source": "datasets/sample_calls.json",
+    "total_conversations_processed": 545,
+    "positive_violations": 325,
+    "compliant_conversations": 220
+  },
+  "environment": {
+    "python_version": "3.11.9",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "llm_provider": "mock-semantic-v1",
+    "assumptions": "Measured single-process in-memory evaluation throughput on synthetic dataset. Model latency is separated from local rule/verification processing latency."
+  },
+  "rule_based_evaluation": {
+    "api_failure_rate": 0.0,
+    "avg_latency_ms": 1.5296,
+    "median_latency_ms": 0.593,
+    "p95_latency_ms": 5.386,
+    "p99_latency_ms": 13.018,
+    "throughput_calls_per_sec": 638.84,
+    "total_wall_time_sec": 0.8531,
+    "classification": {
+      "tp": 234,
+      "tn": 220,
+      "fp": 0,
+      "fn": 91,
+      "accuracy": 0.833,
+      "precision": 1.0,
+      "recall": 0.72,
+      "f1_score": 0.8372,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.28
+    }
+  },
+  "llm_semantic_evaluation": {
+    "provider": "mock-semantic-v1",
+    "api_failure_rate": 0.0,
+    "avg_latency_ms": 0.5839,
+    "median_latency_ms": 0.202,
+    "p95_latency_ms": 2.432,
+    "p99_latency_ms": 5.032,
+    "throughput_calls_per_sec": 1593.38,
+    "total_wall_time_sec": 0.342,
+    "classification": {
+      "tp": 109,
+      "tn": 220,
+      "fp": 0,
+      "fn": 216,
+      "accuracy": 0.6037,
+      "precision": 1.0,
+      "recall": 0.3354,
+      "f1_score": 0.5023,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.6646
+    }
+  },
+  "hybrid_evaluation": {
+    "api_failure_rate": 0.0,
+    "avg_latency_ms": 2.0918,
+    "median_latency_ms": 1.458,
+    "p95_latency_ms": 6.26,
+    "p99_latency_ms": 10.358,
+    "throughput_calls_per_sec": 446.05,
+    "total_wall_time_sec": 1.2218,
+    "avg_local_processing_latency_ms": 1.4346,
+    "avg_model_latency_ms": 0.6573,
+    "classification": {
+      "tp": 318,
+      "tn": 220,
+      "fp": 0,
+      "fn": 7,
+      "accuracy": 0.9872,
+      "precision": 1.0,
+      "recall": 0.9785,
+      "f1_score": 0.9891,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0215
+    }
+  }
+}

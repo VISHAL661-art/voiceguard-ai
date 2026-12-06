@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.evidence-highlight {
+  @apply bg-rose-500/15 text-rose-700 dark:text-rose-300 border-b-2 border-rose-500 px-1 rounded-sm font-medium;
+}

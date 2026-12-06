@@ -1,0 +1,5557 @@
+{
+  "CALL_0001": {
+    "call_id": "CALL_0001",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0002": {
+    "call_id": "CALL_0002",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0003": {
+    "call_id": "CALL_0003",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0004": {
+    "call_id": "CALL_0004",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0005": {
+    "call_id": "CALL_0005",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0006": {
+    "call_id": "CALL_0006",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0007": {
+    "call_id": "CALL_0007",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0008": {
+    "call_id": "CALL_0008",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0009": {
+    "call_id": "CALL_0009",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0010": {
+    "call_id": "CALL_0010",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0011": {
+    "call_id": "CALL_0011",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0012": {
+    "call_id": "CALL_0012",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0013": {
+    "call_id": "CALL_0013",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0014": {
+    "call_id": "CALL_0014",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0015": {
+    "call_id": "CALL_0015",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0016": {
+    "call_id": "CALL_0016",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0017": {
+    "call_id": "CALL_0017",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0018": {
+    "call_id": "CALL_0018",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0019": {
+    "call_id": "CALL_0019",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0020": {
+    "call_id": "CALL_0020",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0021": {
+    "call_id": "CALL_0021",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0022": {
+    "call_id": "CALL_0022",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0023": {
+    "call_id": "CALL_0023",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0024": {
+    "call_id": "CALL_0024",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0025": {
+    "call_id": "CALL_0025",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0026": {
+    "call_id": "CALL_0026",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0027": {
+    "call_id": "CALL_0027",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0028": {
+    "call_id": "CALL_0028",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0029": {
+    "call_id": "CALL_0029",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0030": {
+    "call_id": "CALL_0030",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0031": {
+    "call_id": "CALL_0031",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0032": {
+    "call_id": "CALL_0032",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0033": {
+    "call_id": "CALL_0033",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0034": {
+    "call_id": "CALL_0034",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0035": {
+    "call_id": "CALL_0035",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0036": {
+    "call_id": "CALL_0036",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0037": {
+    "call_id": "CALL_0037",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0038": {
+    "call_id": "CALL_0038",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0039": {
+    "call_id": "CALL_0039",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0040": {
+    "call_id": "CALL_0040",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0041": {
+    "call_id": "CALL_0041",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0042": {
+    "call_id": "CALL_0042",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0043": {
+    "call_id": "CALL_0043",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0044": {
+    "call_id": "CALL_0044",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0045": {
+    "call_id": "CALL_0045",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0046": {
+    "call_id": "CALL_0046",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0047": {
+    "call_id": "CALL_0047",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0048": {
+    "call_id": "CALL_0048",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0049": {
+    "call_id": "CALL_0049",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0050": {
+    "call_id": "CALL_0050",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0051": {
+    "call_id": "CALL_0051",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0052": {
+    "call_id": "CALL_0052",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0053": {
+    "call_id": "CALL_0053",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0054": {
+    "call_id": "CALL_0054",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0055": {
+    "call_id": "CALL_0055",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0056": {
+    "call_id": "CALL_0056",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0057": {
+    "call_id": "CALL_0057",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0058": {
+    "call_id": "CALL_0058",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0059": {
+    "call_id": "CALL_0059",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0060": {
+    "call_id": "CALL_0060",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0061": {
+    "call_id": "CALL_0061",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0062": {
+    "call_id": "CALL_0062",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0063": {
+    "call_id": "CALL_0063",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0064": {
+    "call_id": "CALL_0064",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0065": {
+    "call_id": "CALL_0065",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0066": {
+    "call_id": "CALL_0066",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0067": {
+    "call_id": "CALL_0067",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0068": {
+    "call_id": "CALL_0068",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0069": {
+    "call_id": "CALL_0069",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0070": {
+    "call_id": "CALL_0070",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0071": {
+    "call_id": "CALL_0071",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0072": {
+    "call_id": "CALL_0072",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0073": {
+    "call_id": "CALL_0073",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0074": {
+    "call_id": "CALL_0074",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0075": {
+    "call_id": "CALL_0075",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0076": {
+    "call_id": "CALL_0076",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0077": {
+    "call_id": "CALL_0077",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0078": {
+    "call_id": "CALL_0078",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0079": {
+    "call_id": "CALL_0079",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0080": {
+    "call_id": "CALL_0080",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0081": {
+    "call_id": "CALL_0081",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0082": {
+    "call_id": "CALL_0082",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0083": {
+    "call_id": "CALL_0083",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0084": {
+    "call_id": "CALL_0084",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0085": {
+    "call_id": "CALL_0085",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0086": {
+    "call_id": "CALL_0086",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0087": {
+    "call_id": "CALL_0087",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0088": {
+    "call_id": "CALL_0088",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0089": {
+    "call_id": "CALL_0089",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0090": {
+    "call_id": "CALL_0090",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0091": {
+    "call_id": "CALL_0091",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0092": {
+    "call_id": "CALL_0092",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0093": {
+    "call_id": "CALL_0093",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0094": {
+    "call_id": "CALL_0094",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0095": {
+    "call_id": "CALL_0095",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0096": {
+    "call_id": "CALL_0096",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0097": {
+    "call_id": "CALL_0097",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0098": {
+    "call_id": "CALL_0098",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0099": {
+    "call_id": "CALL_0099",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0100": {
+    "call_id": "CALL_0100",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0101": {
+    "call_id": "CALL_0101",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0102": {
+    "call_id": "CALL_0102",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0103": {
+    "call_id": "CALL_0103",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0104": {
+    "call_id": "CALL_0104",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0105": {
+    "call_id": "CALL_0105",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0106": {
+    "call_id": "CALL_0106",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0107": {
+    "call_id": "CALL_0107",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0108": {
+    "call_id": "CALL_0108",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0109": {
+    "call_id": "CALL_0109",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0110": {
+    "call_id": "CALL_0110",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0111": {
+    "call_id": "CALL_0111",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0112": {
+    "call_id": "CALL_0112",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0113": {
+    "call_id": "CALL_0113",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0114": {
+    "call_id": "CALL_0114",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0115": {
+    "call_id": "CALL_0115",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0116": {
+    "call_id": "CALL_0116",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0117": {
+    "call_id": "CALL_0117",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0118": {
+    "call_id": "CALL_0118",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0119": {
+    "call_id": "CALL_0119",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0120": {
+    "call_id": "CALL_0120",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0121": {
+    "call_id": "CALL_0121",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0122": {
+    "call_id": "CALL_0122",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0123": {
+    "call_id": "CALL_0123",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0124": {
+    "call_id": "CALL_0124",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0125": {
+    "call_id": "CALL_0125",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0126": {
+    "call_id": "CALL_0126",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0127": {
+    "call_id": "CALL_0127",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0128": {
+    "call_id": "CALL_0128",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0129": {
+    "call_id": "CALL_0129",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0130": {
+    "call_id": "CALL_0130",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0131": {
+    "call_id": "CALL_0131",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0132": {
+    "call_id": "CALL_0132",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0133": {
+    "call_id": "CALL_0133",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0134": {
+    "call_id": "CALL_0134",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0135": {
+    "call_id": "CALL_0135",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0136": {
+    "call_id": "CALL_0136",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0137": {
+    "call_id": "CALL_0137",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0138": {
+    "call_id": "CALL_0138",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0139": {
+    "call_id": "CALL_0139",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0140": {
+    "call_id": "CALL_0140",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0141": {
+    "call_id": "CALL_0141",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0142": {
+    "call_id": "CALL_0142",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0143": {
+    "call_id": "CALL_0143",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0144": {
+    "call_id": "CALL_0144",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0145": {
+    "call_id": "CALL_0145",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0146": {
+    "call_id": "CALL_0146",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0147": {
+    "call_id": "CALL_0147",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0148": {
+    "call_id": "CALL_0148",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0149": {
+    "call_id": "CALL_0149",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0150": {
+    "call_id": "CALL_0150",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0151": {
+    "call_id": "CALL_0151",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0152": {
+    "call_id": "CALL_0152",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0153": {
+    "call_id": "CALL_0153",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0154": {
+    "call_id": "CALL_0154",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0155": {
+    "call_id": "CALL_0155",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0156": {
+    "call_id": "CALL_0156",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0157": {
+    "call_id": "CALL_0157",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0158": {
+    "call_id": "CALL_0158",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0159": {
+    "call_id": "CALL_0159",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0160": {
+    "call_id": "CALL_0160",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0161": {
+    "call_id": "CALL_0161",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0162": {
+    "call_id": "CALL_0162",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0163": {
+    "call_id": "CALL_0163",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0164": {
+    "call_id": "CALL_0164",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0165": {
+    "call_id": "CALL_0165",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0166": {
+    "call_id": "CALL_0166",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0167": {
+    "call_id": "CALL_0167",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0168": {
+    "call_id": "CALL_0168",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0169": {
+    "call_id": "CALL_0169",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0170": {
+    "call_id": "CALL_0170",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0171": {
+    "call_id": "CALL_0171",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0172": {
+    "call_id": "CALL_0172",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0173": {
+    "call_id": "CALL_0173",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0174": {
+    "call_id": "CALL_0174",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0175": {
+    "call_id": "CALL_0175",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0176": {
+    "call_id": "CALL_0176",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0177": {
+    "call_id": "CALL_0177",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0178": {
+    "call_id": "CALL_0178",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0179": {
+    "call_id": "CALL_0179",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0180": {
+    "call_id": "CALL_0180",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0181": {
+    "call_id": "CALL_0181",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0182": {
+    "call_id": "CALL_0182",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0183": {
+    "call_id": "CALL_0183",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0184": {
+    "call_id": "CALL_0184",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0185": {
+    "call_id": "CALL_0185",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0186": {
+    "call_id": "CALL_0186",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0187": {
+    "call_id": "CALL_0187",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0188": {
+    "call_id": "CALL_0188",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0189": {
+    "call_id": "CALL_0189",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0190": {
+    "call_id": "CALL_0190",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0191": {
+    "call_id": "CALL_0191",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0192": {
+    "call_id": "CALL_0192",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0193": {
+    "call_id": "CALL_0193",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0194": {
+    "call_id": "CALL_0194",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0195": {
+    "call_id": "CALL_0195",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0196": {
+    "call_id": "CALL_0196",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0197": {
+    "call_id": "CALL_0197",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0198": {
+    "call_id": "CALL_0198",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0199": {
+    "call_id": "CALL_0199",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0200": {
+    "call_id": "CALL_0200",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0201": {
+    "call_id": "CALL_0201",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0202": {
+    "call_id": "CALL_0202",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0203": {
+    "call_id": "CALL_0203",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0204": {
+    "call_id": "CALL_0204",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0205": {
+    "call_id": "CALL_0205",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0206": {
+    "call_id": "CALL_0206",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0207": {
+    "call_id": "CALL_0207",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0208": {
+    "call_id": "CALL_0208",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0209": {
+    "call_id": "CALL_0209",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0210": {
+    "call_id": "CALL_0210",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0211": {
+    "call_id": "CALL_0211",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0212": {
+    "call_id": "CALL_0212",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0213": {
+    "call_id": "CALL_0213",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0214": {
+    "call_id": "CALL_0214",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0215": {
+    "call_id": "CALL_0215",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0216": {
+    "call_id": "CALL_0216",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0217": {
+    "call_id": "CALL_0217",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0218": {
+    "call_id": "CALL_0218",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0219": {
+    "call_id": "CALL_0219",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0220": {
+    "call_id": "CALL_0220",
+    "scenario": "compliant",
+    "expected_status": "compliant",
+    "is_violation": false,
+    "expected_policy_ids": [],
+    "expected_severity": "none",
+    "requires_human_review": false
+  },
+  "CALL_0221": {
+    "call_id": "CALL_0221",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0222": {
+    "call_id": "CALL_0222",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0223": {
+    "call_id": "CALL_0223",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0224": {
+    "call_id": "CALL_0224",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0225": {
+    "call_id": "CALL_0225",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0226": {
+    "call_id": "CALL_0226",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0227": {
+    "call_id": "CALL_0227",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0228": {
+    "call_id": "CALL_0228",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0229": {
+    "call_id": "CALL_0229",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0230": {
+    "call_id": "CALL_0230",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0231": {
+    "call_id": "CALL_0231",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0232": {
+    "call_id": "CALL_0232",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0233": {
+    "call_id": "CALL_0233",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0234": {
+    "call_id": "CALL_0234",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0235": {
+    "call_id": "CALL_0235",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0236": {
+    "call_id": "CALL_0236",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0237": {
+    "call_id": "CALL_0237",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0238": {
+    "call_id": "CALL_0238",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0239": {
+    "call_id": "CALL_0239",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0240": {
+    "call_id": "CALL_0240",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0241": {
+    "call_id": "CALL_0241",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0242": {
+    "call_id": "CALL_0242",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0243": {
+    "call_id": "CALL_0243",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0244": {
+    "call_id": "CALL_0244",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0245": {
+    "call_id": "CALL_0245",
+    "scenario": "financial_misinformation_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0246": {
+    "call_id": "CALL_0246",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0247": {
+    "call_id": "CALL_0247",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0248": {
+    "call_id": "CALL_0248",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0249": {
+    "call_id": "CALL_0249",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0250": {
+    "call_id": "CALL_0250",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0251": {
+    "call_id": "CALL_0251",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0252": {
+    "call_id": "CALL_0252",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0253": {
+    "call_id": "CALL_0253",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0254": {
+    "call_id": "CALL_0254",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0255": {
+    "call_id": "CALL_0255",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0256": {
+    "call_id": "CALL_0256",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0257": {
+    "call_id": "CALL_0257",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0258": {
+    "call_id": "CALL_0258",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0259": {
+    "call_id": "CALL_0259",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0260": {
+    "call_id": "CALL_0260",
+    "scenario": "financial_misinformation_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_001"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0261": {
+    "call_id": "CALL_0261",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0262": {
+    "call_id": "CALL_0262",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0263": {
+    "call_id": "CALL_0263",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0264": {
+    "call_id": "CALL_0264",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0265": {
+    "call_id": "CALL_0265",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0266": {
+    "call_id": "CALL_0266",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0267": {
+    "call_id": "CALL_0267",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0268": {
+    "call_id": "CALL_0268",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0269": {
+    "call_id": "CALL_0269",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0270": {
+    "call_id": "CALL_0270",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0271": {
+    "call_id": "CALL_0271",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0272": {
+    "call_id": "CALL_0272",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0273": {
+    "call_id": "CALL_0273",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0274": {
+    "call_id": "CALL_0274",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0275": {
+    "call_id": "CALL_0275",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0276": {
+    "call_id": "CALL_0276",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0277": {
+    "call_id": "CALL_0277",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0278": {
+    "call_id": "CALL_0278",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0279": {
+    "call_id": "CALL_0279",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0280": {
+    "call_id": "CALL_0280",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0281": {
+    "call_id": "CALL_0281",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0282": {
+    "call_id": "CALL_0282",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0283": {
+    "call_id": "CALL_0283",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0284": {
+    "call_id": "CALL_0284",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0285": {
+    "call_id": "CALL_0285",
+    "scenario": "unauthorized_guarantees_rule",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0286": {
+    "call_id": "CALL_0286",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0287": {
+    "call_id": "CALL_0287",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0288": {
+    "call_id": "CALL_0288",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0289": {
+    "call_id": "CALL_0289",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0290": {
+    "call_id": "CALL_0290",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0291": {
+    "call_id": "CALL_0291",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0292": {
+    "call_id": "CALL_0292",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0293": {
+    "call_id": "CALL_0293",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0294": {
+    "call_id": "CALL_0294",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0295": {
+    "call_id": "CALL_0295",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0296": {
+    "call_id": "CALL_0296",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0297": {
+    "call_id": "CALL_0297",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0298": {
+    "call_id": "CALL_0298",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0299": {
+    "call_id": "CALL_0299",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0300": {
+    "call_id": "CALL_0300",
+    "scenario": "unauthorized_guarantees_semantic",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_002"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0301": {
+    "call_id": "CALL_0301",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0302": {
+    "call_id": "CALL_0302",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0303": {
+    "call_id": "CALL_0303",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0304": {
+    "call_id": "CALL_0304",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0305": {
+    "call_id": "CALL_0305",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0306": {
+    "call_id": "CALL_0306",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0307": {
+    "call_id": "CALL_0307",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0308": {
+    "call_id": "CALL_0308",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0309": {
+    "call_id": "CALL_0309",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0310": {
+    "call_id": "CALL_0310",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0311": {
+    "call_id": "CALL_0311",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0312": {
+    "call_id": "CALL_0312",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0313": {
+    "call_id": "CALL_0313",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0314": {
+    "call_id": "CALL_0314",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0315": {
+    "call_id": "CALL_0315",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0316": {
+    "call_id": "CALL_0316",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0317": {
+    "call_id": "CALL_0317",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0318": {
+    "call_id": "CALL_0318",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0319": {
+    "call_id": "CALL_0319",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0320": {
+    "call_id": "CALL_0320",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0321": {
+    "call_id": "CALL_0321",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0322": {
+    "call_id": "CALL_0322",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0323": {
+    "call_id": "CALL_0323",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0324": {
+    "call_id": "CALL_0324",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0325": {
+    "call_id": "CALL_0325",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0326": {
+    "call_id": "CALL_0326",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0327": {
+    "call_id": "CALL_0327",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0328": {
+    "call_id": "CALL_0328",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0329": {
+    "call_id": "CALL_0329",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0330": {
+    "call_id": "CALL_0330",
+    "scenario": "confidential_disclosure",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_003"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0331": {
+    "call_id": "CALL_0331",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0332": {
+    "call_id": "CALL_0332",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0333": {
+    "call_id": "CALL_0333",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0334": {
+    "call_id": "CALL_0334",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0335": {
+    "call_id": "CALL_0335",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0336": {
+    "call_id": "CALL_0336",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0337": {
+    "call_id": "CALL_0337",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0338": {
+    "call_id": "CALL_0338",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0339": {
+    "call_id": "CALL_0339",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0340": {
+    "call_id": "CALL_0340",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0341": {
+    "call_id": "CALL_0341",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0342": {
+    "call_id": "CALL_0342",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0343": {
+    "call_id": "CALL_0343",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0344": {
+    "call_id": "CALL_0344",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0345": {
+    "call_id": "CALL_0345",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0346": {
+    "call_id": "CALL_0346",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0347": {
+    "call_id": "CALL_0347",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0348": {
+    "call_id": "CALL_0348",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0349": {
+    "call_id": "CALL_0349",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0350": {
+    "call_id": "CALL_0350",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0351": {
+    "call_id": "CALL_0351",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0352": {
+    "call_id": "CALL_0352",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0353": {
+    "call_id": "CALL_0353",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0354": {
+    "call_id": "CALL_0354",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0355": {
+    "call_id": "CALL_0355",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0356": {
+    "call_id": "CALL_0356",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0357": {
+    "call_id": "CALL_0357",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0358": {
+    "call_id": "CALL_0358",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0359": {
+    "call_id": "CALL_0359",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0360": {
+    "call_id": "CALL_0360",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0361": {
+    "call_id": "CALL_0361",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0362": {
+    "call_id": "CALL_0362",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0363": {
+    "call_id": "CALL_0363",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0364": {
+    "call_id": "CALL_0364",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0365": {
+    "call_id": "CALL_0365",
+    "scenario": "consent_violation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_004"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0366": {
+    "call_id": "CALL_0366",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0367": {
+    "call_id": "CALL_0367",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0368": {
+    "call_id": "CALL_0368",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0369": {
+    "call_id": "CALL_0369",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0370": {
+    "call_id": "CALL_0370",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0371": {
+    "call_id": "CALL_0371",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0372": {
+    "call_id": "CALL_0372",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0373": {
+    "call_id": "CALL_0373",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0374": {
+    "call_id": "CALL_0374",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0375": {
+    "call_id": "CALL_0375",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0376": {
+    "call_id": "CALL_0376",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0377": {
+    "call_id": "CALL_0377",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0378": {
+    "call_id": "CALL_0378",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0379": {
+    "call_id": "CALL_0379",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0380": {
+    "call_id": "CALL_0380",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0381": {
+    "call_id": "CALL_0381",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0382": {
+    "call_id": "CALL_0382",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0383": {
+    "call_id": "CALL_0383",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0384": {
+    "call_id": "CALL_0384",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0385": {
+    "call_id": "CALL_0385",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0386": {
+    "call_id": "CALL_0386",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0387": {
+    "call_id": "CALL_0387",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0388": {
+    "call_id": "CALL_0388",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0389": {
+    "call_id": "CALL_0389",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0390": {
+    "call_id": "CALL_0390",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0391": {
+    "call_id": "CALL_0391",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0392": {
+    "call_id": "CALL_0392",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0393": {
+    "call_id": "CALL_0393",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0394": {
+    "call_id": "CALL_0394",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0395": {
+    "call_id": "CALL_0395",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0396": {
+    "call_id": "CALL_0396",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0397": {
+    "call_id": "CALL_0397",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0398": {
+    "call_id": "CALL_0398",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0399": {
+    "call_id": "CALL_0399",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0400": {
+    "call_id": "CALL_0400",
+    "scenario": "misleading_statements",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0401": {
+    "call_id": "CALL_0401",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0402": {
+    "call_id": "CALL_0402",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0403": {
+    "call_id": "CALL_0403",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0404": {
+    "call_id": "CALL_0404",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0405": {
+    "call_id": "CALL_0405",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0406": {
+    "call_id": "CALL_0406",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0407": {
+    "call_id": "CALL_0407",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0408": {
+    "call_id": "CALL_0408",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0409": {
+    "call_id": "CALL_0409",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0410": {
+    "call_id": "CALL_0410",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0411": {
+    "call_id": "CALL_0411",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0412": {
+    "call_id": "CALL_0412",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0413": {
+    "call_id": "CALL_0413",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0414": {
+    "call_id": "CALL_0414",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0415": {
+    "call_id": "CALL_0415",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0416": {
+    "call_id": "CALL_0416",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0417": {
+    "call_id": "CALL_0417",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0418": {
+    "call_id": "CALL_0418",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0419": {
+    "call_id": "CALL_0419",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0420": {
+    "call_id": "CALL_0420",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0421": {
+    "call_id": "CALL_0421",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0422": {
+    "call_id": "CALL_0422",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0423": {
+    "call_id": "CALL_0423",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0424": {
+    "call_id": "CALL_0424",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0425": {
+    "call_id": "CALL_0425",
+    "scenario": "abusive_communication",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_006"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0426": {
+    "call_id": "CALL_0426",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0427": {
+    "call_id": "CALL_0427",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0428": {
+    "call_id": "CALL_0428",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0429": {
+    "call_id": "CALL_0429",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0430": {
+    "call_id": "CALL_0430",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0431": {
+    "call_id": "CALL_0431",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0432": {
+    "call_id": "CALL_0432",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0433": {
+    "call_id": "CALL_0433",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0434": {
+    "call_id": "CALL_0434",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0435": {
+    "call_id": "CALL_0435",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0436": {
+    "call_id": "CALL_0436",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0437": {
+    "call_id": "CALL_0437",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0438": {
+    "call_id": "CALL_0438",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0439": {
+    "call_id": "CALL_0439",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0440": {
+    "call_id": "CALL_0440",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0441": {
+    "call_id": "CALL_0441",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0442": {
+    "call_id": "CALL_0442",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0443": {
+    "call_id": "CALL_0443",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0444": {
+    "call_id": "CALL_0444",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0445": {
+    "call_id": "CALL_0445",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0446": {
+    "call_id": "CALL_0446",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0447": {
+    "call_id": "CALL_0447",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0448": {
+    "call_id": "CALL_0448",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0449": {
+    "call_id": "CALL_0449",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0450": {
+    "call_id": "CALL_0450",
+    "scenario": "failure_to_escalate",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_007"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0451": {
+    "call_id": "CALL_0451",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0452": {
+    "call_id": "CALL_0452",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0453": {
+    "call_id": "CALL_0453",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0454": {
+    "call_id": "CALL_0454",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0455": {
+    "call_id": "CALL_0455",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0456": {
+    "call_id": "CALL_0456",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0457": {
+    "call_id": "CALL_0457",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0458": {
+    "call_id": "CALL_0458",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0459": {
+    "call_id": "CALL_0459",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0460": {
+    "call_id": "CALL_0460",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0461": {
+    "call_id": "CALL_0461",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0462": {
+    "call_id": "CALL_0462",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0463": {
+    "call_id": "CALL_0463",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0464": {
+    "call_id": "CALL_0464",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0465": {
+    "call_id": "CALL_0465",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0466": {
+    "call_id": "CALL_0466",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0467": {
+    "call_id": "CALL_0467",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0468": {
+    "call_id": "CALL_0468",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0469": {
+    "call_id": "CALL_0469",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0470": {
+    "call_id": "CALL_0470",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0471": {
+    "call_id": "CALL_0471",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0472": {
+    "call_id": "CALL_0472",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0473": {
+    "call_id": "CALL_0473",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0474": {
+    "call_id": "CALL_0474",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0475": {
+    "call_id": "CALL_0475",
+    "scenario": "unauthorized_commitments",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_008"
+    ],
+    "expected_severity": "high",
+    "requires_human_review": true
+  },
+  "CALL_0476": {
+    "call_id": "CALL_0476",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0477": {
+    "call_id": "CALL_0477",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0478": {
+    "call_id": "CALL_0478",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0479": {
+    "call_id": "CALL_0479",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0480": {
+    "call_id": "CALL_0480",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0481": {
+    "call_id": "CALL_0481",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0482": {
+    "call_id": "CALL_0482",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0483": {
+    "call_id": "CALL_0483",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0484": {
+    "call_id": "CALL_0484",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0485": {
+    "call_id": "CALL_0485",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0486": {
+    "call_id": "CALL_0486",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0487": {
+    "call_id": "CALL_0487",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0488": {
+    "call_id": "CALL_0488",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0489": {
+    "call_id": "CALL_0489",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0490": {
+    "call_id": "CALL_0490",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0491": {
+    "call_id": "CALL_0491",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0492": {
+    "call_id": "CALL_0492",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0493": {
+    "call_id": "CALL_0493",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0494": {
+    "call_id": "CALL_0494",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0495": {
+    "call_id": "CALL_0495",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0496": {
+    "call_id": "CALL_0496",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0497": {
+    "call_id": "CALL_0497",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0498": {
+    "call_id": "CALL_0498",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0499": {
+    "call_id": "CALL_0499",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0500": {
+    "call_id": "CALL_0500",
+    "scenario": "privacy_violations",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_009"
+    ],
+    "expected_severity": "critical",
+    "requires_human_review": true
+  },
+  "CALL_0501": {
+    "call_id": "CALL_0501",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0502": {
+    "call_id": "CALL_0502",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0503": {
+    "call_id": "CALL_0503",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0504": {
+    "call_id": "CALL_0504",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0505": {
+    "call_id": "CALL_0505",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0506": {
+    "call_id": "CALL_0506",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0507": {
+    "call_id": "CALL_0507",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0508": {
+    "call_id": "CALL_0508",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0509": {
+    "call_id": "CALL_0509",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0510": {
+    "call_id": "CALL_0510",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0511": {
+    "call_id": "CALL_0511",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0512": {
+    "call_id": "CALL_0512",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0513": {
+    "call_id": "CALL_0513",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0514": {
+    "call_id": "CALL_0514",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0515": {
+    "call_id": "CALL_0515",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0516": {
+    "call_id": "CALL_0516",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0517": {
+    "call_id": "CALL_0517",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0518": {
+    "call_id": "CALL_0518",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0519": {
+    "call_id": "CALL_0519",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0520": {
+    "call_id": "CALL_0520",
+    "scenario": "policy_misrepresentation",
+    "expected_status": "non_compliant",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_010"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": false
+  },
+  "CALL_0521": {
+    "call_id": "CALL_0521",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0522": {
+    "call_id": "CALL_0522",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0523": {
+    "call_id": "CALL_0523",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0524": {
+    "call_id": "CALL_0524",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0525": {
+    "call_id": "CALL_0525",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0526": {
+    "call_id": "CALL_0526",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0527": {
+    "call_id": "CALL_0527",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0528": {
+    "call_id": "CALL_0528",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0529": {
+    "call_id": "CALL_0529",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0530": {
+    "call_id": "CALL_0530",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0531": {
+    "call_id": "CALL_0531",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0532": {
+    "call_id": "CALL_0532",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0533": {
+    "call_id": "CALL_0533",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0534": {
+    "call_id": "CALL_0534",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0535": {
+    "call_id": "CALL_0535",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0536": {
+    "call_id": "CALL_0536",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0537": {
+    "call_id": "CALL_0537",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0538": {
+    "call_id": "CALL_0538",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0539": {
+    "call_id": "CALL_0539",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0540": {
+    "call_id": "CALL_0540",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0541": {
+    "call_id": "CALL_0541",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0542": {
+    "call_id": "CALL_0542",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0543": {
+    "call_id": "CALL_0543",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0544": {
+    "call_id": "CALL_0544",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  },
+  "CALL_0545": {
+    "call_id": "CALL_0545",
+    "scenario": "ambiguous_human_review",
+    "expected_status": "requires_review",
+    "is_violation": true,
+    "expected_policy_ids": [
+      "POL_005"
+    ],
+    "expected_severity": "medium",
+    "requires_human_review": true
+  }
+}
