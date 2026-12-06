@@ -136,18 +136,37 @@ On first startup, the backend initializes PostgreSQL tables, seeds all 10 compli
 
 ## Local Development (Without Docker)
 
+### Windows One-Command Launcher
+After setting up `.venv` and `src/frontend/node_modules`, launch both servers together:
+```powershell
+.\run_local.bat
+```
+- **Frontend Dashboard**: http://localhost:5173
+- **Backend API & Swagger Docs**: http://localhost:8000/docs
+
+### Manual Setup (Windows / Linux / macOS)
 ```bash
-# Backend
+# 1. Environment config (optional: add GEMINI_API_KEY; uses SQLite locally by default)
+cp .env.example .env
+
+# 2. Backend
 python -m venv .venv
 .\.venv\Scripts\activate      # or source .venv/bin/activate on Linux/macOS
 pip install -r requirements.txt
 uvicorn src.backend.main:app --reload --port 8000
 
-# Frontend (in a second terminal)
+# 3. Frontend (in a second terminal)
 cd src/frontend
 npm install
 npm run dev
 ```
+
+### Key Environment Variables (`.env`)
+- `DATABASE_URL` — PostgreSQL URL in Docker (`postgresql+psycopg://...`) or `sqlite:///./voiceguard_local.db` locally
+- `GEMINI_API_KEY` — Google Gemini API key (leave empty to run safely in `hybrid_mock` demo mode)
+- `GEMINI_MODEL` — Default `gemini-3.5-flash-lite`
+- `EVALUATION_MODE` — `auto` | `hybrid` | `mock` | `rule_only`
+- `BATCH_SIZE` / `MAX_CONCURRENCY` — Batch chunk size (`50`) and bounded worker threads (`5`)
 
 ---
 
@@ -162,6 +181,9 @@ python datasets/generate_dataset.py
 
 # Run benchmark suite (Rule-Based vs Semantic vs Hybrid)
 python benchmarks/benchmark.py
+
+# Optional: benchmark live Gemini on a small sample (requires GEMINI_API_KEY)
+python benchmarks/benchmark.py --live-gemini --limit 20
 ```
 
 ### Sample Evaluation Output
